@@ -40,17 +40,6 @@ Estudo **Ciência de Dados e IA** no **Ibmec RJ** 🎓. Trabalho com análise de
 
 </div>
 
-## 📈 Estatísticas do GitHub
-
-<div align="center">
-
-<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusSachinho&show_icons=true&hide_border=true&bg_color=0b0b24&title_color=8be9fd&icon_color=a78bfa&text_color=e0e7ff" alt="Estatísticas do GitHub" /></a>
-<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSachinho&layout=compact&hide_border=true&bg_color=0b0b24&title_color=8be9fd&text_color=e0e7ff" alt="Linguagens mais usadas" /></a>
-
-<img src="https://streak-stats.demolab.com/?user=MateusSachinho&hide_border=true&background=0b0b24&ring=8be9fd&fire=a78bfa&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=8be9fd&sideLabels=e0e7ff&dates=a5b4fc" alt="Sequência de contribuições" />
-
-</div>
-
 ## 🏆 Formação e certificações
 
 - 🎓 Aluno Embaixador de Ciência de Dados e IA no Ibmec (fev a dez de 2026), Melhor Embaixador 2026.2
