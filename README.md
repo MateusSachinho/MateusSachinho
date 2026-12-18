@@ -46,4 +46,4 @@ Estudo **Ciência de Dados e IA** no **Ibmec RJ** 🎓. Trabalho com análise de
 - 📜 ESB, Entrepreneurship and Small Business v2.1 (Pearson)
 - 🔐 Cybersecurity Fundamentals (IBM SkillsBuild)
 
-<a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="./img/contato-universo.svg" alt="Conversar no LinkedIn" width="100%" /></a>
+<a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="./img/contato-formal.svg" alt="Entre em contato pelo LinkedIn" width="100%" /></a>
