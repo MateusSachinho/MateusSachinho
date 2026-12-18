@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./img/banner-universo.svg" alt="Oi, eu sou o Mateus. Ciência de Dados e IA" width="100%" />
+<img src="./img/banner-mateus.svg" alt="Mateus Sachinho, Ciência de Dados e IA" width="100%" />
 
 <a href="https://github.com/MateusSachinho"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8BE9FD&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+de+Dados+e+IA+no+Ibmec+RJ;An%C3%A1lise+de+dados+%7C+KPIs+%7C+Dashboards+%7C+ETL;Dados+e+finan%C3%A7as%3A+risco+banc%C3%A1rio" alt="Digitando..." /></a>
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Oi, eu sou o Mateus. Ciência de Dados e IA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Mateus Sachinho. Ciência de Dados e IA">
 <style>
 .st{animation:tw 3.5s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
@@ -38,6 +38,6 @@
 </g>
 <circle cx="205" cy="318" r="17" fill="url(#moon)"/>
 <circle cx="199" cy="313" r="3.4" fill="#000" opacity=".12"/><circle cx="210" cy="323" r="2.4" fill="#000" opacity=".12"/>
-<text class="t1" x="600" y="176" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="44" font-weight="700" fill="#fff">Oi, eu sou o Mateus</text>
+<text class="t1" x="600" y="176" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="44" font-weight="700" fill="#fff">Mateus Sachinho</text>
 <text class="t2" x="600" y="220" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#8be9fd">Ciência de Dados e IA · Ibmec RJ</text>
 </svg>
