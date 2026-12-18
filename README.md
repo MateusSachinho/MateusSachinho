@@ -4,10 +4,9 @@
 
 <a href="https://github.com/MateusSachinho"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Estudante+de+tecnologia+no+IBMEC;Constru%C3%A7%C3%A3o+de+apps+web+de+ponta+a+ponta;Python+%7C+TypeScript+%7C+Java+%7C+React;Sempre+aprendendo+e+publicando+projetos" alt="Digitando..." /></a>
 
-**Eu transformo ideias em projetos que funcionam: do mapa de ônibus ao resumo de notícias no seu e-mail.**
+**Eu transformo ideias em projetos que funcionam: do mapa de ônibus ao convite interativo.**
 
 <a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://noticias-diarias-olive.vercel.app"><img src="https://img.shields.io/badge/Not%C3%ADcias%20Di%C3%A1rias-ao%20vivo-2563eb?style=for-the-badge" alt="Notícias Diárias" /></a>
 
 </div>
 
@@ -23,7 +22,6 @@
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
 | 🚌 [**formiga-bus**](https://github.com/MateusSachinho/formiga-bus) | App mobile-first que mostra os ônibus do Rio de Janeiro se movendo ao vivo num mapa escuro, com filtro por linha e painel de detalhes. | TypeScript, Vite, MapLibre GL, FastAPI |
-| 📰 [**Notícias Diárias**](https://noticias-diarias-olive.vercel.app) | Um e-mail por dia com as notícias novas dos assuntos que você escolhe, resumidas em português, sempre com o link da fonte. | TypeScript, Vercel |
 | 💌 [**convite-valentine**](https://github.com/MateusSachinho/convite-valentine) | Convite interativo feito à mão, só com HTML, CSS e JavaScript. | HTML, CSS, JS |
 | 🌐 [**AP2-DevWeb**](https://github.com/MateusSachinho/AP2-DevWeb) | Site multipágina de Desenvolvimento Web, do layout ao JavaScript. | HTML, CSS, JS |
 
