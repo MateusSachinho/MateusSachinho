@@ -2,12 +2,12 @@
 
 <img src="./banner.svg" alt="Oi, eu sou o Mateus. Ciência de Dados e IA" width="100%" />
 
-<a href="https://github.com/MateusSachinho"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=F08A4B&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+de+Dados+e+IA+no+Ibmec+RJ;An%C3%A1lise+de+dados+%7C+KPIs+%7C+Dashboards+%7C+ETL;Dados+e+finan%C3%A7as%3A+risco+banc%C3%A1rio" alt="Digitando..." /></a>
+<a href="https://github.com/MateusSachinho"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8BE9FD&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+de+Dados+e+IA+no+Ibmec+RJ;An%C3%A1lise+de+dados+%7C+KPIs+%7C+Dashboards+%7C+ETL;Dados+e+finan%C3%A7as%3A+risco+banc%C3%A1rio" alt="Digitando..." /></a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white&logo=linkedin" alt="LinkedIn" /></a>
-<a href="https://github.com/MateusSachinho?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-1b1030?style=for-the-badge&logoColor=white&logo=github" alt="Repositórios" /></a>
+<a href="https://github.com/MateusSachinho?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-0b0b24?style=for-the-badge&logoColor=white&logo=github" alt="Repositórios" /></a>
 
 </div>
 
@@ -44,10 +44,10 @@ Estudo **Ciência de Dados e IA** no **Ibmec RJ** 🎓. Trabalho com análise de
 
 <div align="center">
 
-<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusSachinho&show_icons=true&hide_border=true&bg_color=1b1030&title_color=f08a4b&icon_color=f08a4b&text_color=e9dff5" alt="Estatísticas do GitHub" /></a>
-<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSachinho&layout=compact&hide_border=true&bg_color=1b1030&title_color=f08a4b&text_color=e9dff5" alt="Linguagens mais usadas" /></a>
+<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusSachinho&show_icons=true&hide_border=true&bg_color=0b0b24&title_color=8be9fd&icon_color=a78bfa&text_color=e0e7ff" alt="Estatísticas do GitHub" /></a>
+<a href="https://github.com/MateusSachinho"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSachinho&layout=compact&hide_border=true&bg_color=0b0b24&title_color=8be9fd&text_color=e0e7ff" alt="Linguagens mais usadas" /></a>
 
-<img src="https://streak-stats.demolab.com/?user=MateusSachinho&hide_border=true&background=1b1030&ring=f08a4b&fire=f08a4b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f08a4b&sideLabels=e9dff5&dates=b9a8d0" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com/?user=MateusSachinho&hide_border=true&background=0b0b24&ring=8be9fd&fire=a78bfa&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=8be9fd&sideLabels=e0e7ff&dates=a5b4fc" alt="Sequência de contribuições" />
 
 </div>
 
