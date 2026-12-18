@@ -2,28 +2,16 @@
 
 Estudo Ciência de Dados e IA no Ibmec RJ. Trabalho com análise de dados, KPIs, dashboards e ETL, e quero levar isso para onde dados e finanças se encontram: já analisei indicadores de risco bancário.
 
-## Projetos
-
-| Projeto | O que é | Tecnologias |
-| --- | --- | --- |
-| [formiga-bus](https://github.com/MateusSachinho/formiga-bus) | Os ônibus do Rio de Janeiro se movendo ao vivo num mapa escuro, com filtro por linha. Passou por auditoria de segurança: dados externos tratados contra XSS, CORS restrito, biblioteca vulnerável atualizada e headers de segurança em produção. | TypeScript, Vite, MapLibre GL, FastAPI |
-| [ACs](https://github.com/MateusSachinho/ACs) | Atividades em Python. | Python |
-| [AP2-DevWeb](https://github.com/MateusSachinho/AP2-DevWeb) | Site multipágina de Desenvolvimento Web, do layout ao JavaScript. | HTML, CSS, JavaScript |
-| [convite-valentine](https://github.com/MateusSachinho/convite-valentine) | Convite interativo feito à mão. | HTML, CSS, JavaScript |
+<img src="./stats.svg" alt="150+ kits de estudo para a Casa de Apoio Alegria, 5+ feiras de profissões, Top 5 Brasil na Seletiva de Empreendedorismo Universitário" width="100%" />
 
 ## Ferramentas
 
-- **Dados:** Python, pandas, scikit-learn, SQL, Power BI, Excel
-- **Web:** TypeScript, JavaScript, FastAPI, Vite
-- **Dia a dia:** Git, GitHub, Vercel, Claude Code
+<img src="./stack.svg" alt="Dados: Python, pandas, scikit-learn, SQL, Power BI, Excel. Web: TypeScript, JavaScript, FastAPI, Vite. Dia a dia: Git, GitHub, Vercel, Claude Code" width="100%" />
 
-## Conquistas
+## Formação e certificações
 
-- Top 5 Brasil na Seletiva Brasil de Empreendedorismo Universitário
-- Aluno Embaixador de Ciência de Dados e IA no Ibmec (fev a dez de 2026): 150+ kits de estudo para a Casa de Apoio Alegria, 5+ feiras de profissões e título de Melhor Embaixador 2026.2
+- Aluno Embaixador de Ciência de Dados e IA no Ibmec (fev a dez de 2026), Melhor Embaixador 2026.2
 - ESB, Entrepreneurship and Small Business v2.1 (Pearson)
 - Cybersecurity Fundamentals (IBM SkillsBuild)
 
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/mateus-sachinho/)
+<a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="./cta.svg" alt="Conversar no LinkedIn" width="100%" /></a>
