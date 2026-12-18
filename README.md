@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Oi, eu sou o Mateus. Ciência de Dados e IA" width="100%" />
+<img src="./img/banner-universo.svg" alt="Oi, eu sou o Mateus. Ciência de Dados e IA" width="100%" />
 
 <a href="https://github.com/MateusSachinho"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8BE9FD&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+de+Dados+e+IA+no+Ibmec+RJ;An%C3%A1lise+de+dados+%7C+KPIs+%7C+Dashboards+%7C+ETL;Dados+e+finan%C3%A7as%3A+risco+banc%C3%A1rio" alt="Digitando..." /></a>
 
@@ -15,7 +15,7 @@
 
 Estudo **Ciência de Dados e IA** no **Ibmec RJ** 🎓. Trabalho com análise de dados, KPIs, dashboards e ETL 📊, e quero levar isso para onde dados e finanças se encontram: já analisei indicadores de **risco bancário** 🏦. Uso IA aplicada (LLMs e scikit-learn) e Claude Code no dia a dia 🤖.
 
-<img src="./stats.svg" alt="150+ kits de estudo para a Casa de Apoio Alegria, 5+ feiras de profissões, Top 5 Brasil na Seletiva de Empreendedorismo Universitário" width="100%" />
+<img src="./img/numeros-universo.svg" alt="150+ kits de estudo para a Casa de Apoio Alegria, 5+ feiras de profissões, Top 5 Brasil na Seletiva de Empreendedorismo Universitário" width="100%" />
 
 ## 🛠️ Tecnologias
 
@@ -57,4 +57,4 @@ Estudo **Ciência de Dados e IA** no **Ibmec RJ** 🎓. Trabalho com análise de
 - 📜 ESB, Entrepreneurship and Small Business v2.1 (Pearson)
 - 🔐 Cybersecurity Fundamentals (IBM SkillsBuild)
 
-<a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="./cta.svg" alt="Conversar no LinkedIn" width="100%" /></a>
+<a href="https://www.linkedin.com/in/mateus-sachinho/"><img src="./img/contato-universo.svg" alt="Conversar no LinkedIn" width="100%" /></a>
